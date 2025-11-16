@@ -1,0 +1,81 @@
+ML vs non-ML 3 day results
+
+Comparison against actual S&P 500 values
+=============================================
+ 2025-11-10:
+    Next Open : 6,785.36
+    Next High : 6,841.32
+    Next Low  : 6,770.56
+    Next Close: 6,832.43
+ 2025-11-11:
+    Next Open : 6,815.64
+    Next High : 6,855.13
+    Next Low  : 6,806.87
+    Next Close: 6,846.61
+ 2025-11-12:
+    Next Open : 6,867.77
+    Next High : 6,869.91
+    Next Low  : 6,829.62
+    Next Close: 6,850.92
+
+Machine-learning forecast
+-------------------------
+ Day 1 (2025-11-10)
+ Metric     | Predicted  |   Actual   |   Diff
+------------+------------+------------+-----------
+ Next Open |    6789.13 |    6785.36 |     +3.77
+ Next High |    6777.94 |    6841.32 |    -63.38
+ Next Low  |    6697.12 |    6770.56 |    -73.44
+ Next Close|    6763.19 |    6832.43 |    -69.24
+ Overall accuracy: 99.23%
+
+ Day 2 (2025-11-11)
+ Metric     | Predicted  |   Actual   |   Diff
+------------+------------+------------+-----------
+ Next Open |    6778.59 |    6815.64 |    -37.05
+ Next High |    6728.08 |    6855.13 |   -127.05
+ Next Low  |    6765.63 |    6806.87 |    -41.24
+ Next Close|    6767.68 |    6846.61 |    -78.93
+ Overall accuracy: 98.96%
+
+ Day 3 (2025-11-12)
+ Metric     | Predicted  |   Actual   |   Diff
+------------+------------+------------+-----------
+ Next Open |    6782.37 |    6867.77 |    -85.40
+ Next High |    6759.59 |    6869.91 |   -110.32
+ Next Low  |    6729.95 |    6829.62 |    -99.67
+ Next Close|    6735.70 |    6850.92 |   -115.22
+ Overall accuracy: 98.50%
+
+Average accuracy across 3 day(s): 98.90%
+
+Technical analysis forecast
+---------------------------
+ Day 1 (2025-11-10)
+ Metric     | Predicted  |   Actual   |   Diff
+------------+------------+------------+-----------
+ Next Open |    6722.58 |    6785.36 |    -62.78
+ Next High |    6763.30 |    6841.32 |    -78.02
+ Next Low  |    6688.09 |    6770.56 |    -82.47
+ Next Close|    6726.16 |    6832.43 |   -106.27
+ Overall accuracy: 98.79%
+
+ Day 2 (2025-11-11)
+ Metric     | Predicted  |   Actual   |   Diff
+------------+------------+------------+-----------
+ Next Open |    6715.48 |    6815.64 |   -100.16
+ Next High |    6762.27 |    6855.13 |    -92.86
+ Next Low  |    6679.37 |    6806.87 |   -127.50
+ Next Close|    6720.60 |    6846.61 |   -126.01
+ Overall accuracy: 98.37%
+
+ Day 3 (2025-11-12)
+ Metric     | Predicted  |   Actual   |   Diff
+------------+------------+------------+-----------
+ Next Open |    6714.92 |    6867.77 |   -152.85
+ Next High |    6756.60 |    6869.91 |   -113.31
+ Next Low  |    6678.92 |    6829.62 |   -150.70
+ Next Close|    6717.55 |    6850.92 |   -133.37
+ Overall accuracy: 97.99%
+
+Average accuracy across 3 day(s): 98.38%
