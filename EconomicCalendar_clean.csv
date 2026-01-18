@@ -628,6 +628,4 @@ event_date,event_time,event_timestamp,day_of_week,currency,impact,event_name,act
 2025-11-05,10:00,2025-11-05T10:00:00,Wednesday,USD,,ISM Non-Manufacturing Prices (Oct),70.0,68.0,69.4,70.0,68.0,69.4,2.0,2.941176470588235,0
 2025-11-05,10:30,2025-11-05T10:30:00,Wednesday,USD,,Crude Oil Inventories,5.202M,-2.500M,-6.858M,5202000.0,-2500000.0,-6858000.0,7702000.0,-308.08,0
 2025-11-05,13:00,2025-11-05T13:00:00,Wednesday,USD,,U.S. President Trump Speaks,,,,,,,,,0
-2025-11-12,13:00,2025-11-12T13:00:00,Wednesday,USD,,10-Year Note Auction,4.074%,,4.117%,4.074,,4.117,,,0
-2025-11-13,12:00,2025-11-13T12:00:00,Thursday,USD,,Crude Oil Inventories,6.413M,1.000M,5.202M,6413000.0,1000000.0,5202000.0,5413000.0,541.3000000000001,0
-2025-11-13,13:00,2025-11-13T13:00:00,Thursday,USD,,30-Year Bond Auction,4.694%,,4.734%,4.694,,4.734,,,0
+
